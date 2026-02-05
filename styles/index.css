@@ -1,0 +1,44 @@
+body {background-color: #222;}
+#wrap {
+    background-color: #fff;
+    width: 440px; height: 956px;
+    margin: 0 auto;
+    background-image:url(../images/bg1.jpg);
+    background-size:100% auto;/* w h */
+    background-repeat:no-repeat;/* 화면보다 이미지가 작을 때 */
+    background-position:center;/* x y */
+    padding:100px 0 0 ;
+    text-align: center;
+}
+#wrap #title {
+    margin-bottom: 50px;
+}
+#wrap #title p {
+    margin-bottom: 15px;
+}
+#wrap #title h1 {}
+#wrap #title h1 span {
+    font-weight: 700;
+}
+#wrap #birthday_frm {}
+#wrap #birthday_frm > * {}
+#wrap #birthday_frm input {
+    display: block;
+    width: 110px; height: 35px;
+    text-align: center;
+    border-radius: 10px;
+    margin: 0 auto;
+}
+#wrap #birthday_frm input::placeholder {color:#ccc}
+#wrap #birthday_frm input:focus {border: 2px solid blue;}
+#wrap #birthday_frm #user_year {margin-bottom: 10px;}
+#wrap #birthday_frm #user_month {margin-bottom: 10px;}
+#wrap #birthday_frm #user_day {
+    margin-bottom: 50px;
+}
+#wrap #birthday_frm #birthday_btn {
+    background-color: black; color: white;
+    height: 50px; width: 250px;
+    border-radius: 25px;
+}
+#wrap #birthday_frm #birthday_btn:hover {background-color: #666;}
